@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PXXL 静态站试用</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; display: grid; place-items: center; min-height: 100vh; background: #0f172a; color: #e2e8f0; }
+  main { text-align: center; padding: 2rem; }
+  h1 { font-size: 2rem; margin-bottom: .5rem; }
+  p { color: #94a3b8; }
+  code { background: #1e293b; padding: .15rem .4rem; border-radius: .3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PXXL 部署成功</h1>
+  <p>这是一个静态站试用页。把本文件放进 GitHub 仓库根目录，在 PXXL 选该仓库部署即可。</p>
+  <p>上线时间（浏览器本地）：<code id="t"></code></p>
+</main>
+<script>
+  document.getElementById('t').textContent = new Date().toLocaleString('zh-CN');
+</script>
+</body>
+</html>
